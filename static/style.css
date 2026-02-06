@@ -1,0 +1,148 @@
+
+/*GLOBAL RESET*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', 'Poppins', system-ui, sans-serif;
+    background: linear-gradient(135deg, #E6E6FA, #C3B1E1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2E2E2E;
+}
+
+/*APP CONTAINER*/
+.app-container {
+    background: linear-gradient(
+        145deg,
+        #EBD6B0,
+        #D9BF94
+    );
+    border-radius: 24px;
+    padding: 32px 42px 42px;
+    width: 540px;
+    text-align: center;
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/*HEADINGS & TOP BAR*/
+h1 {
+    margin-bottom: 12px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #4A3B2A;
+}
+
+.top-bar {
+    margin-bottom: 22px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #5C4A36;
+}
+
+/*GAME CONTAINER*/
+.game-container {
+    background: linear-gradient(
+        145deg,
+        #F3E2BF,
+        #E1C699
+    );
+    border-radius: 20px;
+    padding: 26px;
+    box-shadow:
+        inset 0 4px 12px rgba(0, 0, 0, 0.25),
+        0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/*GAME BOARD*/
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    gap: 14px;
+    justify-content: center;
+}
+
+/*CARD BASE*/
+
+.card {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(
+        145deg,
+        #E2C79E,
+        #C8AD7E
+    );
+    border-radius: 16px;
+    font-size: 44px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: transparent;
+    position: relative;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+/*FLIPPED CARD*/
+.card.flipped {
+    background: linear-gradient(
+        145deg,
+        #C3B1E1,
+        #A78BFA
+    );
+    color: #2E1065;
+    transform: rotateY(180deg) scale(1.05);
+    box-shadow:
+        0 14px 35px rgba(167, 139, 250, 0.6);
+}
+
+/* MATCHED CARD */
+.card.matched {
+    background: linear-gradient(
+        145deg,
+        #86EFAC,
+        #22C55E
+    );
+    color: #022C22;
+    cursor: default;
+    transform: scale(1.05);
+    box-shadow:
+        0 0 25px rgba(34, 197, 94, 0.7);
+}
+
+/* STATUS TEXT */
+#status {
+    margin-top: 22px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #4A3B2A;
+}
+
+/* SMOOTH TOUCH FEEL */
+.card,
+.app-container,
+.game-container {
+    -webkit-tap-highlight-color: transparent;
+}
